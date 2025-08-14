@@ -1,0 +1,552 @@
+/* properties_system/static/properties_system/css/admin.css */
+
+/* ==========================================
+   General Admin Enhancements
+   ========================================== */
+
+.module h2 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.inline-group .tabular {
+    overflow-x: auto;
+}
+
+/* Property System Specific Styles */
+.dynamic_property_instances {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.dynamic_property_instances h3 {
+    background: #2196F3;
+    color: white;
+    padding: 10px 15px;
+    margin: -15px -15px 15px -15px;
+    border-radius: 8px 8px 0 0;
+    font-size: 14px;
+}
+
+/* ==========================================
+   Property Filter Container
+   ========================================== */
+
+.property-filter-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.property-filter {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.property-filter:focus {
+    outline: none;
+    border-color: #2196F3;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+.property-category-filter {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   Property Rows
+   ========================================== */
+
+.inline-related {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    padding: 15px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.inline-related:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.inline-related.hidden-property {
+    display: none;
+}
+
+.inline-related.has-error {
+    border-color: #f44336;
+    background: #ffebee;
+}
+
+.inline-related .errorlist {
+    color: #f44336;
+    margin: 5px 0;
+    padding: 5px;
+    background: white;
+    border-radius: 4px;
+}
+
+/* Property Labels */
+.inline-related label {
+    font-weight: 600;
+    color: #333;
+    display: inline-block;
+    min-width: 150px;
+    margin-right: 10px;
+}
+
+/* Property Categories */
+.inline-related[data-property-category="appearance"] {
+    border-left: 4px solid #4CAF50;
+}
+
+.inline-related[data-property-category="layout"] {
+    border-left: 4px solid #2196F3;
+}
+
+.inline-related[data-property-category="behavior"] {
+    border-left: 4px solid #FF9800;
+}
+
+.inline-related[data-property-category="content"] {
+    border-left: 4px solid #9C27B0;
+}
+
+/* ==========================================
+   Widget Type Indicators
+   ========================================== */
+
+.widget-type-indicator {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-left: 10px;
+}
+
+.widget-type-indicator.ui-widget {
+    background: #4CAF50;
+    color: white;
+}
+
+.widget-type-indicator.property-object {
+    background: #FF9800;
+    color: white;
+}
+
+.widget-type-indicator.layout-widget {
+    background: #2196F3;
+    color: white;
+}
+
+/* ==========================================
+   Property Value Display
+   ========================================== */
+
+.property-value {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+}
+
+.property-value[data-property-type="color"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.property-value[data-property-type="boolean"] {
+    font-weight: bold;
+}
+
+/* ==========================================
+   Template System
+   ========================================== */
+
+.template-buttons {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f0f4f8;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.template-buttons button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.template-buttons button:hover {
+    background: #1976D2;
+}
+
+.template-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+
+.template-modal-content {
+    background: white;
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.template-modal h2 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #2196F3;
+    padding-bottom: 10px;
+}
+
+.template-list {
+    margin: 20px 0;
+}
+
+.template-item {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.template-item:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.template-item h3 {
+    margin: 0 0 10px 0;
+    color: #2196F3;
+}
+
+.template-item p {
+    margin: 0 0 10px 0;
+    color: #666;
+}
+
+.template-item button {
+    padding: 6px 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.template-item button:hover {
+    background: #45a049;
+}
+
+/* ==========================================
+   Widget Tree Display
+   ========================================== */
+
+.widget-tree {
+    font-family: 'Courier New', monospace;
+    line-height: 1.8;
+    padding: 15px;
+    background: #2d2d2d;
+    color: #f8f8f2;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+.widget-tree strong {
+    color: #66d9ef;
+}
+
+.widget-tree a {
+    color: #a6e22e;
+    text-decoration: none;
+}
+
+.widget-tree a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   Code Preview
+   ========================================== */
+
+.code-preview-container {
+    position: relative;
+    margin: 15px 0;
+}
+
+.code-preview-container pre {
+    background: #2d2d2d;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.5;
+    max-height: 400px;
+}
+
+.code-preview-container .copy-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.code-preview-container .copy-button:hover {
+    background: #45a049;
+}
+
+/* Syntax Highlighting */
+.code-preview-container .keyword {
+    color: #66d9ef;
+}
+
+.code-preview-container .string {
+    color: #e6db74;
+}
+
+.code-preview-container .comment {
+    color: #75715e;
+}
+
+.code-preview-container .number {
+    color: #ae81ff;
+}
+
+/* ==========================================
+   Inline Form Enhancements
+   ========================================== */
+
+.inline-group .tabular tr.add-row td {
+    background: #4CAF50;
+    padding: 10px;
+    text-align: center;
+}
+
+.inline-group .tabular tr.add-row td a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.inline-deletelink {
+    color: #f44336 !important;
+    font-weight: bold;
+}
+
+/* ==========================================
+   Help Text Styling
+   ========================================== */
+
+.help {
+    display: block;
+    margin-top: 5px;
+    padding: 8px 12px;
+    background: #e3f2fd;
+    border-left: 3px solid #2196F3;
+    border-radius: 0 4px 4px 0;
+    color: #1565C0;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* ==========================================
+   Loading States
+   ========================================== */
+
+.loading {
+    position: relative;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 30px;
+    height: 30px;
+    margin: -15px 0 0 -15px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #2196F3;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ==========================================
+   Responsive Design
+   ========================================== */
+
+@media (max-width: 768px) {
+    .property-filter-container {
+        flex-direction: column;
+    }
+
+    .inline-related label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .template-modal-content {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+/* ==========================================
+   Custom Scrollbar
+   ========================================== */
+
+.inline-group::-webkit-scrollbar {
+    height: 8px;
+    width: 8px;
+}
+
+.inline-group::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.inline-group::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.inline-group::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* ==========================================
+   Status Indicators
+   ========================================== */
+
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-indicator.active {
+    background: #4CAF50;
+    animation: pulse 2s infinite;
+}
+
+.status-indicator.inactive {
+    background: #f44336;
+}
+
+.status-indicator.pending {
+    background: #FF9800;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(76, 175, 80, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+    }
+}
+
+/* ==========================================
+   Tooltips
+   ========================================== */
+
+.tooltip-trigger {
+    position: relative;
+    display: inline-block;
+    color: #2196F3;
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+.tooltip-trigger:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 12px;
+    background: #333;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+    z-index: 1000;
+    margin-bottom: 5px;
+}
+
+.tooltip-trigger:hover::before {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #333;
+    margin-bottom: -5px;
+}
